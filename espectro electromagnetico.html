@@ -1,0 +1,237 @@
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maxwell Simulado na Escola</title>
+<link rel="shortcut icon" href="images/descarregar6.webp" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', 'Times New Roman', Times, serif;
+}
+
+body{
+    background: wheat;
+    color:black;
+    line-height:1.6;
+}
+
+header{
+    padding:30px;
+    text-align:center;
+    background:black(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+header h1{
+    font-size:2.5rem;
+    letter-spacing:2px;
+}
+
+nav{
+    background:red;
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    list-style:none;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    background:white;
+    color:black;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#00c6ff;
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+.section{
+    padding:60px 10%;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:black;
+    color: white;
+    padding:25px;
+    border-radius:15px;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#00c6ff;
+    color:white;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:red;
+    color: white;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:1.8rem;
+    }
+}
+
+
+        .container {
+            display: flex;
+            gap: 2rem;
+            padding: 1rem;
+            flex-wrap: wrap;
+        }
+
+
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            min-height: 100vh;
+        }
+
+        .left, .right {
+            flex: 1;
+           text-align: justify;
+            background-color: wheat;
+            box-sizing: border-box;
+        }
+
+        .left {
+            background-color: wheat;
+            
+        }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Maxwell Simulado na Escola</h1>
+    <p>Aprenda Electromagnetismo de forma dinâmica e interactiva</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="inicio.html">Início</a></li>
+<li><a href="fundamentacao.html">Teoria</a></li>
+<li><a href="simulacao.html">Simulações</a></li>
+<li><a href="actividades.html">Actividades</a></li>
+<li><a href="historico.html">História</a></li>
+<li><a href="equacoes.html">Equações</a></li>
+<li><a href="avaliar.html">Avaliação</a></li>
+<li><a href="sobre.html">Sobre</a></li>
+</ul>
+</nav>
+
+
+
+<section class="section">
+    <h2 style="text-align:center;margin-bottom:40px;">Espectro Electromagnético</h2>
+    
+    <div class="container">
+        
+ <div class="container">
+        <div class="left">
+            <div>
+            <p>O espectro electromagnético é o conjunto de todas as possíveis frequências ou comprimentos de onda das ondas eletromagnéticas, desde as mais longas e de baixa frequência, como as ondas de rádio, até as mais curtas e de altíssima frequência, como os raios gama.
+
+Todas essas ondas fazem parte da mesma natureza física, pois são formadas pela propagação de campos elétricos e magnéticos perpendiculares entre si e à direção de propagação, mas diferem nos efeitos que produzem e em suas aplicações.</p>
+            <p>Todas as ondas eletromagnéticas apresentam frequência de oscilação, comprimento de onda e amplitude. Além disso, o comprimento de onda e a frequência são grandezas inversamente proporcionais, por isso, ondas de alta frequência, como os raios x ou raios gama, apresentaram comprimentos muito pequenos. A figura seguinte mostra o espectro eletromagnético e as diferentes faixas de ondas eletromagnéticas existentes.</p>
+          </div>
+                  <center>
+                    <img src="./images/espectro.webp" width="100%" style="position: relative; ">
+                  </center> 
+
+        <p>As ondas electromagnéticas se propagam mesmo no vácuo, transportam energia, e são geradas por cargas elétricas aceleradas. A luz que vemos, por exemplo, é apenas uma pequena faixa dentro de um enorme espectro que inclui muitas outras radiações invisíveis aos nossos olhos, mas que possuem grande importância na ciência, na medicina, nas telecomunicações e na tecnologia.</p>
+        <p>Para melhor compreender a diversidade e as aplicações das ondas electromagnéticas, apresenta-se a seguir a tabela 1, que as classifica de acordo com o seu comprimento de onda e a frequência em que operam. Esta classificação permite identificar as principais faixas do espectro eletromagnético, desde as ondas de rádio até os raios cósmicos e relacioná-las com suas aplicações práticas em áreas como comunicação, medicina, indústria e ciência. A tabela serve como um recurso didático para visualizar a organização do espectro electromagnético e reconhecer a importância de cada tipo de onda no contexto tecnológico e científico actual.</p>
+        
+        <center>
+             <img src="images/tabela.png" width="=100px" style="position: relative;">
+        </center>
+       
+        </div>
+
+
+         <div class="right">
+            <p>
+                Após a leitura deste conteúdo, recomendamos que assista ao vídeo disponível nesta página. Ele complementa as informações apresentadas, trazendo exemplos visuais e explicações detalhadas que facilitam a compreensão do tema, tornando a aprendizagem mais clara e dinâmica.
+            </p>
+          <center>
+           <p align="justify" color="666666" height=50% width=17% style="position: relative; left: 3px; top: -70px;"></p>
+            <a href="./videos/Espectro Eletromagnético (480p)_1751227651300.webm" target="_blank" rel="external"><video src="./videos/Espectro Eletromagnético (480p)_1751227651300.webm"  width="222px" height="170px" style="position: relative; left:-22px; top: 14px;"></video></a>
+            <p>Video 1: Produção de ondas electromagnéticas.</p> 
+            <br>
+            <a href="./videos/Espectro Eletromagnético _ ciências 9º ano (720p)_1751227554878.webm" target="_blank" rel="external"><video src="./videos/Espectro Eletromagnético _ ciências 9º ano (720p)_1751227554878.webm"  width="222px" height="170px" style="position: relative; left:-22px; top: 14px;"></video></a>
+            <p>Video 2: Propagação de ondas electromagnéticas.</p>
+          </center>   
+            
+    </div>
+
+   
+</section>
+
+<footer>
+    © 2026 | Armando Ananias Matavele  
+    <p>Universidade Eduardo Mondlane</p>
+</footer>
+
+</body>
+</html>

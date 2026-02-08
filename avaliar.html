@@ -1,0 +1,359 @@
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maxwell Simulado na Escola</title>
+<link rel="shortcut icon" href="images/descarregar6.webp" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', 'Times New Roman', Times, serif;
+}
+
+body{
+    background: wheat;
+    color:black;
+    line-height:1.6;
+}
+
+header{
+    padding:30px;
+    text-align:center;
+    background:black(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+header h1{
+    font-size:2.5rem;
+    letter-spacing:2px;
+}
+
+nav{
+    background:red;
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    list-style:none;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    background:white;
+    color:black;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#00c6ff;
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+.section{
+    padding:60px 10%;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:black;
+    color: white;
+    padding:25px;
+    border-radius:15px;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#00c6ff;
+    color:white;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:red;
+    color: white;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:1.8rem;
+    }
+}
+
+
+        .container {
+            display: flex;
+            gap: 2rem;
+            padding: 1rem;
+            flex-wrap: wrap;
+        }
+
+
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            min-height: 100vh;
+        }
+
+        .left, .right {
+            flex: 1;
+           text-align: justify;
+            background-color: white;
+            box-sizing: border-box;
+        }
+
+        .left {
+            background-color: white;
+            
+        }
+
+
+        #avaliacao {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f2f2f2;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  .star {
+    font-size: 40px;
+    cursor: pointer;
+    color: #ccc;
+  }
+  .star.selected {
+    color: gold;
+  }
+  #nivel {
+    margin: 10px 0;
+    font-weight: bold;
+  }
+  #contagem {
+    margin-top: 15px;
+    font-style: italic;
+  }
+  input, textarea {
+    width: 90%;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  textarea {
+    resize: vertical;
+  }
+  button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    font-weight: bold;
+  }
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Maxwell Simulado na Escola</h1>
+    <p>Aprenda Electromagnetismo de forma dinâmica e interactiva</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="inicio.html">Início</a></li>
+<li><a href="fundamentacao.html">Teoria</a></li>
+<li><a href="simulacao.html">Simulações</a></li>
+<li><a href="actividades.html">Actividades</a></li>
+<li><a href="historico.html">História</a></li>
+<li><a href="equacoes.html">Equações</a></li>
+<li><a href="avaliar.html">Avaliação</a></li>
+<li><a href="sobre.html">Sobre</a></li>
+</ul>
+</nav>
+
+
+
+<section class="section">
+
+       
+<p>Para avaliar nosso conteúdo, preencha seu nome e email, selecione o número de estrelas que corresponde à sua opinião sobre o material e clique em Enviar Avaliação. Cada estrela representa um nível de satisfação, do Péssimo ao Excelente, e sua avaliação nos ajuda a melhorar continuamente o conteúdo oferecido.</p>
+			<br>
+
+            <div id="avaliacao">
+  <h2>Avalie nosso conteúdo</h2>
+
+  
+<div id="avaliacao">
+  
+
+  <input type="text" id="nome" placeholder="Seu nome" required>
+  <input type="email" id="email" placeholder="Seu email" required>
+  <textarea id="comentario" placeholder="Seu comentário" rows="4" required></textarea>
+
+  <div id="estrelas">
+    <span class="star" data-value="1" title="Péssimo">&#9733;</span>
+    <span class="star" data-value="2" title="Ruim">&#9733;</span>
+    <span class="star" data-value="3" title="Bom">&#9733;</span>
+    <span class="star" data-value="4" title="Muito Bom">&#9733;</span>
+    <span class="star" data-value="5" title="Excelente">&#9733;</span>
+  </div>
+  <div id="nivel"></div>
+  <button id="enviar">Enviar Avaliação</button>
+  <div id="contagem"></div>
+
+<script>
+  const estrelas = document.querySelectorAll('.star');
+  const nivel = document.getElementById('nivel');
+  const enviarBtn = document.getElementById('enviar');
+  const contagemEl = document.getElementById('contagem');
+
+  const nomeInput = document.getElementById('nome');
+  const emailInput = document.getElementById('email');
+  const comentarioInput = document.getElementById('comentario');
+
+  const niveis = ["Péssimo", "Ruim", "Bom", "Muito Bom", "Excelente"];
+
+  // Recuperar contagem e média do localStorage
+  let avaliacoes = JSON.parse(localStorage.getItem('avaliacoes')) || [];
+  atualizarContagem();
+
+  let notaSelecionada = 0;
+
+  function aplicarEstrelas(valor) {
+    estrelas.forEach(star => {
+      star.classList.toggle('selected', Number(star.dataset.value) <= valor);
+    });
+    nivel.textContent = valor ? `Nível: ${niveis[valor - 1]}` : '';
+    notaSelecionada = valor;
+  }
+
+  estrelas.forEach(star => {
+    star.addEventListener('click', () => aplicarEstrelas(star.dataset.value));
+  });
+
+  enviarBtn.addEventListener('click', () => {
+    const nome = nomeInput.value.trim();
+    const email = emailInput.value.trim();
+    const comentario = comentarioInput.value.trim();
+
+    if (!nome || !email || !notaSelecionada || !comentario) {
+      alert("Por favor, preencha todos os campos e selecione uma avaliação antes de enviar.");
+      return;
+    }
+
+    // Salvar avaliação localmente
+    avaliacoes.push(notaSelecionada);
+    localStorage.setItem('avaliacoes', JSON.stringify(avaliacoes));
+    atualizarContagem();
+
+    // Envio via mailto
+    const emailDestino = "armandoananiasmatavele@gmail.com"; // Substitua pelo email real do site
+    const assunto = encodeURIComponent("Nova Avaliação do Site");
+    const corpo = encodeURIComponent(
+      `Nome: ${nome}\nEmail: ${email}\nAvaliação: ${notaSelecionada} estrela(s) - ${niveis[notaSelecionada-1]}\nComentário: ${comentario}`
+    );
+
+    window.location.href = `mailto:${emailDestino}?subject=${assunto}&body=${corpo}`;
+
+    // Resetar formulário
+    nomeInput.value = "";
+    emailInput.value = "";
+    comentarioInput.value = "";
+    aplicarEstrelas(0);
+    alert("Obrigado pela sua avaliação!");
+  });
+
+  function atualizarContagem() {
+    const total = avaliacoes.length;
+    const media = total ? (avaliacoes.reduce((a,b)=>a+b,0)/total).toFixed(1) : 0;
+    contagemEl.textContent = `Número de avaliações: ${total} | Média: ${media} estrelas`;
+  }
+</script>
+
+
+
+            
+        </div>
+			
+			
+           
+            
+        </div>
+<br>
+       
+
+
+        </div>
+
+        
+
+   
+</section>
+
+<footer>
+    © 2026 | Armando Ananias Matavele  
+    <p>Universidade Eduardo Mondlane</p>
+</footer>
+
+</body>
+</html>

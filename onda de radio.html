@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <title>Maxwell na Escola</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+  <script src="sketch copy.js"></script>
+  <link rel="shortcut icon" href="images/descarregar6.webp" type="image/x-icon">
+  <style>
+    body {
+      margin: 0;
+      background-color: #eef;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    canvas {
+      border: 2px solid #333;
+      background-color: wheat;
+    }
+  </style>
+</head>
+<body>
+  <script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'pt',       // Idioma original do site
+      autoDisplay: false        // Não mostrar o widget
+    }, 'google_translate_element');
+  }
+
+  // Detecta o idioma do navegador
+  const userLang = navigator.language || navigator.userLanguage; // ex: "en-US", "fr-FR"
+  
+  if (!userLang.startsWith('pt')) {  // Se não for português, ativa tradução
+    // Cria o elemento necessário invisível
+    const translateDiv = document.createElement('div');
+    translateDiv.id = 'google_translate_element';
+    translateDiv.style.display = 'none';
+    document.body.appendChild(translateDiv);
+
+    // Carrega o script do Google Translate
+    const script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.src = "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+    document.body.appendChild(script);
+  }
+</script>
+
+</body>
+</html>

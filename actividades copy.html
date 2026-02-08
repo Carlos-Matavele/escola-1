@@ -1,0 +1,742 @@
+
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maxwell Simulado na Escola</title>
+<link rel="shortcut icon" href="images/descarregar6.webp" type="image/x-icon">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', 'Times New Roman', Times, serif;
+}
+
+body{
+    background: wheat;
+    color:black;
+    line-height:1.6;
+}
+
+header{
+    padding:30px;
+    text-align:center;
+    background:black(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+header h1{
+    font-size:2.5rem;
+    letter-spacing:2px;
+}
+
+nav{
+    background:red;
+    padding:15px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    list-style:none;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    background:white;
+    color:black;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#00c6ff;
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+.section{
+    padding:60px 10%;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:black;
+    color: white;
+    padding:25px;
+    border-radius:15px;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#00c6ff;
+    color:white;
+}
+
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:red;
+    color: white;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:1.8rem;
+    }
+}
+
+
+        .container {
+            display: flex;
+            gap: 2rem;
+            padding: 1rem;
+            flex-wrap: wrap;
+        }
+
+
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            min-height: 100vh;
+        }
+
+        .left, .right {
+            flex: 1;
+           text-align: justify;
+            background-color: wheat;
+            box-sizing: border-box;
+        }
+
+        .left {
+            background-color: wheat;
+            
+        }
+
+        .pdf-list {
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    gap: 30px; /* espaço entre os itens */
+    list-style: none; /* remove bolinhas */
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap; /* quebra para nova linha no responsivo */
+}
+
+
+.pdf-list li {
+    text-align: center;
+}
+
+.pdf-list img {
+    width: 60px; /* tamanho do ícone */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.2s;
+}
+
+.pdf-list img:hover {
+    transform: scale(1.1);
+}
+
+.pdf-list p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+
+    .wrap { max-width:1100px; margin:0 auto; background:#fff; padding:22px; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,0.08); }
+    h1,h2,h3 { margin:8px 0 16px; color:#0b4d8a; }
+    .section { margin-bottom:24px; border-top:1px solid #eee; padding-top:18px; }
+    .question { margin-bottom:16px; padding:12px; border-radius:8px; background:#fbfdff; border:1px solid #eef6ff; }
+    .q-title { font-weight:600; margin-bottom:8px; }
+    label.option { display:block; margin:6px 0; cursor:pointer; }
+    textarea, input[type="text"], select { width:100%; box-sizing:border-box; padding:8px; border-radius:6px; border:1px solid #ccdbe9; }
+    .small { font-size:0.9em; color:#555; margin-top:6px; }
+    .btn { display:inline-block; padding:10px 14px; background:#0b79d0; color:white; border-radius:8px; border:none; cursor:pointer; margin-right:10px; }
+    .btn.secondary { background:#5b708a; }
+    .result { margin-top:12px; font-weight:700; }
+    .teacher { background:#fff7e6; border:1px solid #ffe1a8; padding:6px 8px; border-radius:6px; display:inline-block; margin-top:8px; }
+    .footer { margin-top:22px; font-size:0.9em; color:#666; }
+    .note { font-size:0.95em; color:#444; margin-bottom:10px; }
+    .grid { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+    @media(max-width:780px){ .grid{grid-template-columns:1fr} }
+  </style>
+
+        
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Maxwell Simulado na Escola</h1>
+    <p>Aprenda Electromagnetismo de forma dinâmica e interactiva</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="inicio.html">Início</a></li>
+<li><a href="fundamentacao.html">Teoria</a></li>
+<li><a href="simulacao.html">Simulações</a></li>
+<li><a href="actividades.html">Actividades</a></li>
+<li><a href="historico.html">História</a></li>
+<li><a href="equacoes.html">Equações</a></li>
+<li><a href="avaliar.html">Avaliação</a></li>
+<li><a href="sobre.html">Sobre</a></li>
+</ul>
+</nav>
+
+
+
+<section class="section">
+    <h2 style="text-align:center;margin-bottom:40px;">Actividades </h2>
+    
+ <div class="wrap">
+    <h1>Quiz – Ondas Electromagnéticas &amp; Equações de Maxwell</h1>
+    <p class="note">Este ficheiro contém os dois quizzes. As questões de escolha (MCQ) e Verdadeiro/Falso são corrigidas automaticamente. As respostas numéricas e dissertativas devem ser corrigidas pelo professor. Use o botão <strong>Guardar respostas (.json)</strong> para descarregar as respostas do aluno.</p>
+
+    <!-- ===== ONDAS ===== -->
+    <div class="section" id="ondas">
+      <h2>Quiz: Ondas Electromagnéticas</h2>
+
+      <h3>Parte I — Conceitos / MCQ / V-F</h3>
+
+      <!-- Q1 -->
+      <div class="question" id="q1">
+        <div class="q-title">1. Qual das seguintes opções representa uma característica comum a todas as ondas electromagnéticas?</div>
+        <label class="option"><input type="radio" name="ondas_q1" value="a"> a) Necessitam de meio material para se propagar</label>
+        <label class="option"><input type="radio" name="ondas_q1" value="b"> b) São ondas longitudinais</label>
+        <label class="option"><input type="radio" name="ondas_q1" value="c"> c) Propagam-se à mesma velocidade no vácuo</label>
+        <label class="option"><input type="radio" name="ondas_q1" value="d"> d) Possuem sempre o mesmo comprimento de onda</label>
+      </div>
+
+      <!-- Q2 -->
+      <div class="question" id="q2">
+        <div class="q-title">2. Qual destas ondas tem maior energia?</div>
+        <label class="option"><input type="radio" name="ondas_q2" value="a"> a) Onda de rádio</label>
+        <label class="option"><input type="radio" name="ondas_q2" value="b"> b) Microondas</label>
+        <label class="option"><input type="radio" name="ondas_q2" value="c"> c) Luz visível</label>
+        <label class="option"><input type="radio" name="ondas_q2" value="d"> d) Raios gama</label>
+      </div>
+
+      <!-- Q3 -->
+      <div class="question" id="q3">
+        <div class="q-title">3. A luz visível é uma faixa do espectro electromagnético com comprimentos de onda entre:</div>
+        <label class="option"><input type="radio" name="ondas_q3" value="a"> a) 10⁻¹² m e 10⁻⁹ m</label>
+        <label class="option"><input type="radio" name="ondas_q3" value="b"> b) 400 nm e 700 nm</label>
+        <label class="option"><input type="radio" name="ondas_q3" value="c"> c) 1 mm e 1 cm</label>
+        <label class="option"><input type="radio" name="ondas_q3" value="d"> d) 700 μm e 1 mm</label>
+      </div>
+
+      <!-- Q4 -->
+      <div class="question" id="q4">
+        <div class="q-title">4. A geração de uma onda electromagnética ocorre quando:</div>
+        <label class="option"><input type="radio" name="ondas_q4" value="a"> a) Um corpo se aquece até evaporar</label>
+        <label class="option"><input type="radio" name="ondas_q4" value="b"> b) Cargas eléctricas se movimentam aceleradamente</label>
+        <label class="option"><input type="radio" name="ondas_q4" value="c"> c) Um corpo vibra em meio elástico</label>
+        <label class="option"><input type="radio" name="ondas_q4" value="d"> d) Um campo magnético constante se forma</label>
+      </div>
+
+      <!-- Q5 -->
+      <div class="question" id="q5">
+        <div class="q-title">5. As ondas electromagnéticas se propagam com maior velocidade em:</div>
+        <label class="option"><input type="radio" name="ondas_q5" value="a"> a) Vidro</label>
+        <label class="option"><input type="radio" name="ondas_q5" value="b"> b) Água</label>
+        <label class="option"><input type="radio" name="ondas_q5" value="c"> c) Ar</label>
+        <label class="option"><input type="radio" name="ondas_q5" value="d"> d) Vácuo</label>
+      </div>
+
+      <!-- Q6 V/F -->
+      <div class="question" id="q6">
+        <div class="q-title">6. Indique se as afirmações a seguir são Verdadeiras (V) ou Falsas (F).</div>
+        <div class="grid">
+          <div>
+            <label class="small">a) As ondas electromagnéticas se propagam perpendicularmente aos campos eléctrico e magnético.
+              <select id="ondas_q6a"><option value=""></option><option>V</option><option>F</option></select>
+            </label>
+            <label class="small">b) As microondas são utilizadas em radares e aquecimento de alimentos.
+              <select id="ondas_q6b"><option value=""></option><option>V</option><option>F</option></select>
+            </label>
+            <label class="small">c) A radiação ultravioleta é menos energética do que a luz visível.
+              <select id="ondas_q6c"><option value=""></option><option>V</option><option>F</option></select>
+            </label>
+          </div>
+          <div>
+            <label class="small">d) Raios X podem ser usados para exames médicos, mas são inofensivos em qualquer quantidade.
+              <select id="ondas_q6d"><option value=""></option><option>V</option><option>F</option></select>
+            </label>
+            <label class="small">e) As ondas de rádio possuem as maiores frequências no espectro electromagnético.
+              <select id="ondas_q6e"><option value=""></option><option>V</option><option>F</option></select>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q7 dissertativa -->
+      <div class="question" id="q7">
+        <div class="q-title">7. Explique o que significa dizer que uma onda electromagnética é transversal.</div>
+        <textarea id="ondas_q7" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual pelo professor.</div>
+      </div>
+
+      <!-- Q8 desenho -->
+      <div class="question" id="q8">
+        <div class="q-title">8. Desenhe um esboço representando uma onda electromagnética e indique: direção de propagação, campo eléctrico e campo magnético.</div>
+        <div class="small">(Desenho feito em papel; o aluno pode anexar imagem externamente.)</div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="question" id="q9">
+        <div class="q-title">9. Cite três aplicações práticas diferentes de ondas electromagnéticas e qual faixa do espectro cada uma utiliza.</div>
+        <textarea id="ondas_q9" placeholder="Ex.: Comunicação móvel — microondas; Raios X — diagnóstico médico; ..."></textarea>
+        <div class="teacher">Correcção manual pelo professor.</div>
+      </div>
+
+      <!-- Q10 -->
+      <div class="question" id="q10">
+        <div class="q-title">10. Quais cuidados devem ser tomados ao se utilizar fontes de radiação como raios X ou radiação ultravioleta?</div>
+        <textarea id="ondas_q10" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual pelo professor.</div>
+      </div>
+
+      <h3>Parte II — Cálculos</h3>
+      <p class="small">Constante: velocidade da luz no vácuo c = 3,00×10<sup>8</sup> m/s. As respostas numéricas devem ser verificadas pelo professor.</p>
+
+      <!-- Parte II: 1..24 -->
+      <!-- Para cada questão de cálculo, criamos um input text. -->
+      <div class="question" id="p2q1">
+        <div class="q-title">II.1 Uma onda electromagnética tem frequência de 5,0×10<sup>14</sup> Hz. Calcule o comprimento de onda no vácuo.</div>
+        <input type="text" id="p2_q1" placeholder="Resposta em metros">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q2">
+        <div class="q-title">II.2 Uma onda de rádio possui comprimento de onda igual a 1500 m. Qual é sua frequência?</div>
+        <input type="text" id="p2_q2" placeholder="Resposta em Hz">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q3">
+        <div class="q-title">II.3 A luz azul possui comprimento de onda aproximadamente 450 nm. (a) Converta para metros. (b) Determine sua frequência.</div>
+        <input type="text" id="p2_q3a" placeholder="(a) em metros">
+        <input type="text" id="p2_q3b" placeholder="(b) frequência em Hz">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q4">
+        <div class="q-title">II.4 Frequência 2,5×10<sup>10</sup> Hz. Determine o comprimento de onda no vácuo.</div>
+        <input type="text" id="p2_q4" placeholder="Resposta em metros">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q5">
+        <div class="q-title">II.5 Comprimento de onda de frequência 1,0×10<sup>6</sup> Hz no vácuo.</div>
+        <input type="text" id="p2_q5" placeholder="Resposta em metros">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q6">
+        <div class="q-title">II.6 Estação AM 800 kHz. (a) Qual o comprimento de onda? (b) Essa onda se propaga melhor durante o dia ou à noite? Justifique.</div>
+        <input type="text" id="p2_q6a" placeholder="(a) comprimento de onda (m)">
+        <textarea id="p2_q6b" placeholder="(b) Justificação (texto)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q7">
+        <div class="q-title">II.7 Infravermelho 3,0×10<sup>13</sup> Hz. Calcule o comprimento de onda.</div>
+        <input type="text" id="p2_q7" placeholder="Resposta em metros">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q8">
+        <div class="q-title">II.8 Microondas doméstico 2,45 GHz. (a) Qual o comprimento de onda? (b) Em que faixa do espectro está?</div>
+        <input type="text" id="p2_q8a" placeholder="(a) comprimento (m)">
+        <input type="text" id="p2_q8b" placeholder="(b) faixa (texto)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q9">
+        <div class="q-title">II.9 Laser 632,8 nm. Determine a frequência.</div>
+        <input type="text" id="p2_q9" placeholder="Frequência em Hz">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q10">
+        <div class="q-title">II.10 Comprimento de onda 1,0×10⁻³ m. (a) Qual a frequência no vácuo? (b) A qual faixa pertence?</div>
+        <input type="text" id="p2_q10a" placeholder="(a) frequência (Hz)">
+        <input type="text" id="p2_q10b" placeholder="(b) faixa (texto)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q11">
+        <div class="q-title">II.11 Comprimento de onda 3 m. Calcule a frequência.</div>
+        <input type="text" id="p2_q11" placeholder="Frequência em Hz">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q12">
+        <div class="q-title">II.12 Frequência 1,5×10⁸ Hz. Determine o comprimento de onda.</div>
+        <input type="text" id="p2_q12" placeholder="Comprimento em metros">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q13">
+        <div class="q-title">II.13 Luz vermelha frequência 4,8×10¹4 Hz. Qual o comprimento de onda?</div>
+        <input type="text" id="p2_q13" placeholder="Comprimento em metros">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q14">
+        <div class="q-title">II.14 Luz violeta 400 nm. (a) Converta para metros. (b) Calcule a frequência.</div>
+        <input type="text" id="p2_q14a" placeholder="(a) metros">
+        <input type="text" id="p2_q14b" placeholder="(b) frequência (Hz)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q15">
+        <div class="q-title">II.15 Estação de TV 600 MHz. Qual o comprimento de onda?</div>
+        <input type="text" id="p2_q15" placeholder="Comprimento em metros">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q16">
+        <div class="q-title">II.16 Radar 1,0×10⁹ Hz. (a) Qual o comprimento de onda? (b) Essa onda é maior ou menor que microonda 2,45 GHz?</div>
+        <input type="text" id="p2_q16a" placeholder="(a) comprimento (m)">
+        <input type="text" id="p2_q16b" placeholder="(b) maior/menor (texto)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q17">
+        <div class="q-title">II.17 Raio-X 1,0×10⁻10 m. Calcule a frequência e identifique a faixa do espectro.</div>
+        <input type="text" id="p2_q17a" placeholder="Frequência (Hz)">
+        <input type="text" id="p2_q17b" placeholder="Faixa (texto)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q18">
+        <div class="q-title">II.18 Laser verde 532 nm. Determine sua frequência.</div>
+        <input type="text" id="p2_q18" placeholder="Frequência (Hz)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q19">
+        <div class="q-title">II.19 Frequência 3×10⁶ Hz. Qual o comprimento de onda? A que faixa pertence?</div>
+        <input type="text" id="p2_q19a" placeholder="Comprimento (m)">
+        <input type="text" id="p2_q19b" placeholder="Faixa (texto)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q20">
+        <div class="q-title">II.20 Radiação UV comprimento 1,0×10⁻7 m. (a) Calcule a frequência. (b) É mais energética que luz azul?</div>
+        <input type="text" id="p2_q20a" placeholder="(a) frequência (Hz)">
+        <textarea id="p2_q20b" placeholder="(b) Justifique (texto)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q21">
+        <div class="q-title">II.21 Infravermelho frequência 3,5×10¹³ Hz. Calcule o comprimento de onda em micrómetros (µm).</div>
+        <input type="text" id="p2_q21" placeholder="Comprimento (µm)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q22">
+        <div class="q-title">II.22 Compare A: λ=700 nm e B: λ=350 nm. (a) Qual tem maior frequência? (b) Qual é mais energética?</div>
+        <input type="text" id="p2_q22a" placeholder="(a) maior frequência (A/B)">
+        <input type="text" id="p2_q22b" placeholder="(b) mais energética (A/B)">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q23">
+        <div class="q-title">II.23 Comprimento de onda 0,15 m. (a) Qual a frequência? (b) Mais parecida com rádio ou microondas?</div>
+        <input type="text" id="p2_q23a" placeholder="(a) frequência (Hz)">
+        <input type="text" id="p2_q23b" placeholder="(b) rádio / microondas">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="p2q24">
+        <div class="q-title">II.24 Feixe visível 500 nm. Calcule a frequência e diga se é azul ou verde.</div>
+        <input type="text" id="p2_q24a" placeholder="Frequência (Hz)">
+        <input type="text" id="p2_q24b" placeholder="Azul ou Verde?">
+        <div class="teacher">Correcção manual.</div>
+      </div>
+    </div>
+
+    <!-- ===== MAXWELL ===== -->
+    <div class="section" id="maxwell">
+      <h2>Quiz: Equações de Maxwell</h2>
+      <p class="small">Todas as questões abaixo são, em geral, dissertativas; insira a sua resposta no campo correspondente.</p>
+
+      <div class="question" id="m1">
+        <div class="q-title">1. Explique, em suas palavras, o que diz a Lei de Gauss para o campo eléctrico.</div>
+        <textarea id="m_q1" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m2">
+        <div class="q-title">2. Uma carga pontual de 6,0×10⁻⁶ C está no centro de uma esfera imaginária de raio 0,2 m. Determine o fluxo eléctrico total através da superfície da esfera.</div>
+        <input type="text" id="m_q2" placeholder="Fluxo (m²·N/C)">
+        <div class="small">Dica: use Φ = Q_interno/ε₀, com ε₀ ≈ 8,85×10⁻¹² F/m.</div>
+        <div class="teacher">Correcção manual / verificar cálculo.</div>
+      </div>
+
+      <div class="question" id="m3">
+        <div class="q-title">3. Se o raio da esfera da questão anterior dobrar, o fluxo eléctrico muda? Justifique.</div>
+        <textarea id="m_q3" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m4">
+        <div class="q-title">4. Uma caixa cúbica envolve três cargas: +4 μC, −1 μC e +2 μC. Qual é o fluxo eléctrico total que sai da superfície da caixa?</div>
+        <input type="text" id="m_q4" placeholder="Fluxo (m²·N/C)">
+        <div class="small">Dica: some as cargas internas e use Φ = Q_total/ε₀.</div>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m5">
+        <div class="q-title">5. É possível ter fluxo eléctrico diferente de zero sem haver carga dentro da superfície fechada? Explique.</div>
+        <textarea id="m_q5" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m6">
+        <div class="q-title">6. Enuncie a Lei de Gauss para o campo magnético.</div>
+        <textarea id="m_q6" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m7">
+        <div class="q-title">7. Por que o fluxo magnético através de uma superfície fechada é sempre zero?</div>
+        <textarea id="m_q7" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m8">
+        <div class="q-title">8. Um aluno afirma que “se cortarmos um ímã ao meio, ficaremos com um polo norte e outro sul separados”. Está correcto? Explique com base na Lei de Gauss magnética.</div>
+        <textarea id="m_q8" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m9">
+        <div class="q-title">9. Se as linhas de campo magnético fossem abertas, o que isso significaria para as equações de Maxwell?</div>
+        <textarea id="m_q9" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m10">
+        <div class="q-title">10. Desenhe as linhas de campo magnético de um ímã de barra e explique onde o campo é mais intenso.</div>
+        <textarea id="m_q10" placeholder="Descreva o desenho e onde o campo é mais intenso"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m11">
+        <div class="q-title">11. Explique o princípio da Lei de Faraday usando o exemplo de um gerador eléctrico.</div>
+        <textarea id="m_q11" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m12">
+        <div class="q-title">12. Uma espira circular de raio 0,10 m está em campo magnético uniforme perpendicular ao seu plano. O campo cresce de 0,0 T para 0,50 T em 2,0 s. Calcule a fem induzida.</div>
+        <input type="text" id="m_q12" placeholder="Fem induzida (V)">
+        <div class="small">Dica: ε = - dΦ/dt = -A ΔB/Δt, área A = π r².</div>
+        <div class="teacher">Correcção manual / ver cálculo.</div>
+      </div>
+
+      <div class="question" id="m13">
+        <div class="q-title">13. Qual é o sentido da corrente induzida na questão anterior, considerando a regra da mão direita?</div>
+        <textarea id="m_q13" placeholder="Sentido (texto)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m14">
+        <div class="q-title">14. Um campo magnético diminui ao longo do tempo. O que acontece com a corrente induzida na espira?</div>
+        <textarea id="m_q14" placeholder="Resposta (texto)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m15">
+        <div class="q-title">15. Por que a Lei de Faraday tem um sinal negativo?</div>
+        <textarea id="m_q15" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m16">
+        <div class="q-title">16. Descreva, de forma simples, o que a Lei de Ampère relaciona.</div>
+        <textarea id="m_q16" placeholder="Resposta (texto livre)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m17">
+        <div class="q-title">17. Um fio rectilíneo longo conduz corrente de 3,0 A. O que acontece com o campo magnético se a corrente for duplicada?</div>
+        <textarea id="m_q17" placeholder="Resposta (texto)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m18">
+        <div class="q-title">18. O que Maxwell acrescentou à Lei de Ampère para que ela fosse válida em todas as situações?</div>
+        <textarea id="m_q18" placeholder="Resposta (texto)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m19">
+        <div class="q-title">19. Um capacitor está sendo carregado por uma corrente de 0,20 A. Existe campo magnético entre as placas durante o carregamento? Explique usando a Lei de Ampère–Maxwell.</div>
+        <textarea id="m_q19" placeholder="Resposta (texto)"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+
+      <div class="question" id="m20">
+        <div class="q-title">20. Dê um exemplo prático em que a corrente de deslocamento seja importante.</div>
+        <textarea id="m_q20" placeholder="Exemplo e explicação"></textarea>
+        <div class="teacher">Correcção manual.</div>
+      </div>
+    </div>
+
+    <!-- Buttons -->
+    <div style="margin-top:16px">
+      <button class="btn" onclick="calculateScore()">Ver Resultado</button>
+      <button class="btn secondary" onclick="downloadResponses()">Guardar respostas (.json)</button>
+      <span id="score" class="result"></span>
+    </div>
+
+    <div class="footer">
+      <p><strong>Nota:</strong> Pontuação mostrada inclui apenas as questões automaticamente corrigíveis (MCQ e V/F). As respostas textuais e cálculos devem ser corrigidos manualmente.</p>
+    </div>
+  </div>
+
+  <script>
+    // Gabarito para MCQ / VF
+    const gabarito = {
+      ondas_q1: "c",
+      ondas_q2: "d",
+      ondas_q3: "b",
+      ondas_q4: "b",
+      ondas_q5: "d",
+      // V/F: expected values
+      ondas_q6a: "V",
+      ondas_q6b: "V",
+      ondas_q6c: "F",
+      ondas_q6d: "F",
+      ondas_q6e: "F"
+    };
+
+    function calculateScore(){
+      let total = 0;
+      let correct = 0;
+
+      // MCQ 1-5
+      for (let i=1;i<=5;i++){
+        total++;
+        const name = 'ondas_q'+i;
+        const el = document.querySelector(`input[name="${name}"]:checked`);
+        if (el && el.value === gabarito[name]) correct++;
+      }
+
+      // V/F (5 items)
+      const vfIds = ['ondas_q6a','ondas_q6b','ondas_q6c','ondas_q6d','ondas_q6e'];
+      vfIds.forEach(id=>{
+        total++;
+        const v = document.getElementById(id).value;
+        if (v !== "" && v === gabarito[id]) correct++;
+      });
+
+      document.getElementById('score').innerText = `Pontuação automática: ${correct} de ${total} (MCQ/V-F)`;
+    }
+
+    // Função para recolher todas as respostas e baixar JSON
+    function downloadResponses(){
+      const data = {};
+      // Recolher todos inputs, selects, textareas
+      const inputs = document.querySelectorAll('input[type="text"]');
+      inputs.forEach(i => { data[i.id || i.parentElement.id || ('input_'+Math.random())] = i.value || ""; });
+
+      const rads = document.querySelectorAll('input[type="radio"]');
+      const radiosByName = {};
+      rads.forEach(r => {
+        if(!radiosByName[r.name]) radiosByName[r.name] = document.querySelector(`input[name="${r.name}"]:checked`)?.value || "";
+      });
+      Object.assign(data, radiosByName);
+
+      const selects = document.querySelectorAll('select');
+      selects.forEach(s => { data[s.id || ('sel_'+Math.random())] = s.value || ""; });
+
+      const textareas = document.querySelectorAll('textarea');
+      textareas.forEach(t => { data[t.id || ('ta_'+Math.random())] = t.value || ""; });
+
+      // Add timestamp
+      data._timestamp = new Date().toISOString();
+
+      const blob = new Blob([JSON.stringify(data, null, 2)], {type: "application/json"});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'respostas_quiz_' + (new Date()).toISOString().slice(0,19).replace(/:/g,'-') + '.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+       
+
+
+        
+
+   
+</section>
+
+<footer>
+    © 2026 | Armando Ananias Matavele  
+    <p>Universidade Eduardo Mondlane</p>
+</footer>
+
+</body>
+</html>
